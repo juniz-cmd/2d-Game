@@ -1,0 +1,43 @@
+# depslib dependency file v1.0
+1732549463 source:z:\c++\c++ 2\projetjeu\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1729577316 source:z:\c++\c++ 2\projetjeu\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1733159359 source:z:\c++\c++ 2\projetjeu\s102\src\main.cpp
+	<vector>
+	<iostream>
+	"Moteur.h"
+	"Image.h"
+	"Personnage.h"
+
+1733158898 source:z:\c++\c++ 2\projetjeu\s102\src\personnage.cpp
+	<SDL_image.h>
+	"SDL.h"
+	"Personnage.h"
+
+1733684572 source:c:\users\lassa\onedrive\documents\code\c++\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1733684572 source:c:\users\lassa\onedrive\documents\code\c++\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1733688550 source:c:\users\lassa\onedrive\documents\code\c++\s102\src\main.cpp
+	<vector>
+	<iostream>
+	"Moteur.h"
+	"Image.h"
+	"Personnage.h"
+
+1733688037 source:c:\users\lassa\onedrive\documents\code\c++\s102\src\personnage.cpp
+	<SDL_image.h>
+	"SDL.h"
+	"Personnage.h"
+

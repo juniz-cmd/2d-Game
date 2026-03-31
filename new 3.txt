@@ -1,0 +1,2 @@
+Prenez connaissance du fichier src/main.cpp qui contient notre fonction main. Compilez et lancez le programme. Que se passe-t-il ? Que fait ce programme, pour l’instant ?
+Le terminal se lance mais avec un fond noir
