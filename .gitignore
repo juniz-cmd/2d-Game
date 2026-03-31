@@ -1,0 +1,34 @@
+# Build folders
+bin/
+obj/
+build/
+Debug/
+Release/
+
+# Executables
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.so
+*.dll
+
+# Logs / temp
+*.log
+*.tmp
+
+# IDE (Code::Blocks)
+*.layout
+*.depend
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional: ignore local SDL if installed elsewhere
+# SDL2/
